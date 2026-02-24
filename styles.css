@@ -1,0 +1,117 @@
+:root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --text: #0f172a;
+    --muted: #475569;
+    --primary: #ff3d00;
+    --secondary: #00b894;
+    --border: #e2e8f0;
+    --focus: #1d4ed8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #fff5f2 0%, #effff9 100%);
+    color: var(--text);
+    display: grid;
+    place-items: center;
+    padding: 24px;
+}
+
+.card {
+    width: 100%;
+    max-width: 500px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+h2,
+h3 {
+    margin: 0 0 8px;
+    font-size: 1.6rem;
+}
+
+.subtitle {
+    margin: 0 0 22px;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.field {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+input,
+select {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.98rem;
+    outline: none;
+    transition: border-color .2s, box-shadow .2s;
+    background: #fff;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--focus);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+.actions {
+    margin-top: 18px;
+}
+
+button,
+.link {
+    width: 100%;
+    display: inline-block;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    background: linear-gradient(90deg, var(--primary), #ff7a00);
+    cursor: pointer;
+    transition: transform .15s ease, filter .15s ease;
+}
+
+button:hover,
+.link:hover {
+    transform: translateY(-1px);
+    filter: brightness(1.03);
+}
+
+.item {
+    margin: 10px 0;
+    padding: 10px 12px;
+    background: #f8fafc;
+    border-left: 4px solid var(--secondary);
+    border-radius: 8px;
+}
+
+.status {
+    margin-top: 14px;
+    font-weight: 700;
+    color: var(--primary);
+}
+
